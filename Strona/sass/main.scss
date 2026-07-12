@@ -1,0 +1,71 @@
+@use '.colors' as *;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+
+body {
+  font-family: 'Montserrrat', sans-serif;
+  background-color: #333;
+  
+}
+nav {
+  text-transform: uppercase;
+
+.navbar-toggler {
+    padding: 10px 15px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+    .nav-link, 
+    .navbarnav .show>.nav-link,
+    .navbar-brand,
+    .fa-bars {
+    color: $white;
+}
+
+   .nav-link:focus,
+   .nav-link:hover,
+   .navbarnav .nav-link.active,
+   .navbar-nav .show>.nav-link {
+  color: $main-color;
+ }
+}
+
+header.hero-img {
+    position: relative;
+    height: 100vh;
+    bckground-image: url('../img/playstation_640.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: $white;
+z-index: 0;
+    h1 {
+        text-transform: uppercase;
+    }
+
+    .hero-shadow {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: -5;
+    }
+
+    .hero-text {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100%;
+    }
+}
